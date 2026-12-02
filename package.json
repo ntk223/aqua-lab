@@ -1,0 +1,13 @@
+{
+  "name": "aqua-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mô hình 3D tương tác hệ tuần hoàn ở cá, tối ưu cho điện thoại",
+  "scripts": {
+    "check": "node --check app.js && node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "python3 -m http.server 4173 --directory _site --bind 127.0.0.1"
+  },
+  "engines": { "node": ">=22" }
+}
